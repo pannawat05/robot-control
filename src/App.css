@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: white;
+}
+
+.container {
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.status {
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+
+/* layout */
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+/* button */
+button {
+  border: none;
+  border-radius: 14px;
+  padding: 12px 18px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #1e293b;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #334155;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* selected */
+.active {
+  background: #2563eb;
+}
+
+/* grid control */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  gap: 12px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* control buttons */
+.control {
+  font-size: 20px;
+  padding: 16px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 18px;
+}
+
+/* big buttons */
+.big {
+  padding: 16px 22px;
+  font-size: 18px;
+  border-radius: 18px;
+}
+
+/* card */
+.card {
+  background: rgba(30, 41, 59, 0.6);
+  border-radius: 20px;
+  padding: 16px;
+  margin-top: 20px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.05);
+}
